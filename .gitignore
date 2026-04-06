@@ -1,0 +1,48 @@
+# Byte-code files
+*.pyc
+__pycache__
+*.pyd
+*.bin
+
+# Distributions / packaging
+.Python
+build/
+dist/
+wheels/
+share/man/man1/
+share/man/man1/*.gz
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+lib/
+lib64/
+include/
+
+# Editor/OS temporary files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite
+*.sqlite3
+
+# Specific to testing
+.pytest_cache/
+
+# Jupyter Notebook specific
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.flaskenv
+
